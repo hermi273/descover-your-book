@@ -54,3 +54,50 @@ form {
 .submit-btn:hover {
     background-color: #C4561C;
 }
+.book-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px;
+}
+.book-card {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.genre-button {
+    width: 200px;
+}
+
+.genre-button summary {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.genre-button ul {
+    list-style: none;
+    padding: 0;
+}
+
+.genre-button li {
+    background-color: white;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+.genre-button a {
+    color: black;
+    text-decoration: none;
+}
+.genre-button li:hover {
+    background-color: lightgray;
+}

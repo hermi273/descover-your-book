@@ -1,8 +1,8 @@
 body {
-    background-color: lightblue;
+    background-color:#9d8e8c
 }
 .navbar {
-    background-color: black;
+    background-color: rgb(42, 34, 34);
     padding: 30px;
     display: flex;
     gap: 30px;
@@ -100,4 +100,16 @@ form {
 }
 .genre-button li:hover {
     background-color: lightgray;
+}
+.location-card {
+    background-color: white;
+    padding: 25px;
+    margin: 30px;
+    border-radius: 15px;
+    max-width: 800px;
+    box-shadow: 0 4px 10px gray;
+}
+.home-image {
+    border-radius: 25px;
+    box-shadow: 0 4px 10px gray;
 }

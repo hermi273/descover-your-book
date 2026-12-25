@@ -113,3 +113,597 @@ form {
     border-radius: 25px;
     box-shadow: 0 4px 10px gray;
 }
+.book-details {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 35px;
+    margin: 30px;
+    background-color: #F3E9DC;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #C9BBAA;
+}
+
+.book-cover {
+    border-radius: 15px;
+    box-shadow: 0 5px 12px gray;
+}
+
+.book-info {
+    padding: 20px;
+    color: #49382D;
+}
+
+.book-info h1 {
+    color: #75452F;
+    font-size: 35px;
+}
+
+.book-info h2 {
+    color: #9B684B;
+}
+
+.about-book {
+    background-color: #FFF9F1;
+    padding: 35px;
+    margin: 30px;
+    border-radius: 20px;
+    border-left: 7px solid #A66B45;
+    box-shadow: 0 4px 12px #D6C5B5;
+}
+
+.about-book h2 {
+    color: #75452F;
+    font-size: 28px;
+}
+
+.about-book p {
+    color: #51443A;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+iframe {
+    border-radius: 15px;
+    margin: 20px;
+    box-shadow: 0 4px 12px gray;
+}
+
+/* AUTHOR PAGE */
+
+.author-page {
+    background-color: #F4EFF3;
+    font-family: Georgia, serif;
+    padding: 20px;
+}
+
+/* Back link */
+
+.back-link {
+    color: #56334F;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Author introduction */
+
+.author-hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: #39283D;
+    color: white;
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 20px;
+}
+
+.author-photo {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #D6A6BC;
+}
+
+.author-heading h1 {
+    font-size: 38px;
+    color: #F2C6D8;
+}
+
+.author-heading p {
+    font-size: 18px;
+}
+
+.author-label {
+    color: #E9A9C5;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+/* Biography */
+
+.author-about {
+    background-color: white;
+    padding: 35px;
+    margin: 30px 0;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px #CDBFC9;
+}
+
+.author-about h2 {
+    color: #56334F;
+    font-size: 28px;
+}
+
+.author-about p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #514851;
+}
+
+/* Author books */
+
+.author-books {
+    background-color: #E8D9E3;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.author-books h2 {
+    color: #56334F;
+    font-size: 28px;
+}
+
+.books-subtitle {
+    color: #756174;
+    font-size: 16px;
+}
+
+.author-book-card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    margin: 25px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #BBAAB8;
+}
+
+.author-book-cover {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.author-book-card h3 {
+    color: #56334F;
+    font-size: 21px;
+}
+
+.author-book-card p {
+    color: #756174;
+}
+
+/* MATT HAIG AUTHOR PAGE */
+
+.matt-page {
+    background-color: #F3F0E6;
+    font-family: Georgia, serif;
+    padding: 20px;
+}
+
+.matt-hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: #254B3B;
+    color: white;
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 20px;
+}
+
+.matt-photo {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #C9B98B;
+}
+
+.matt-heading h1 {
+    font-size: 42px;
+    color: #E7D6A5;
+}
+
+.matt-heading p {
+    font-size: 18px;
+}
+
+.matt-label {
+    color: #D6C18C;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.matt-about {
+    background-color: white;
+    padding: 35px;
+    margin: 30px 0;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px #C8C3B4;
+}
+
+.matt-about h2 {
+    color: #254B3B;
+    font-size: 28px;
+}
+
+.matt-about p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #514F46;
+}
+
+.matt-books {
+    background-color: #E3E2D1;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.matt-books h2 {
+    color: #254B3B;
+    font-size: 28px;
+}
+
+.matt-book-card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    margin: 25px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #B8B5A6;
+}
+
+.matt-book-cover {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.matt-book-card h3 {
+    color: #254B3B;
+}
+
+/* PAULO COELHO AUTHOR PAGE */
+
+.paulo-page {
+    background-color: #F5EBDD;
+    font-family: Georgia, serif;
+    padding: 20px;
+}
+
+.paulo-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #763F32;
+    color: white;
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 20px;
+}
+
+.paulo-photo {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50% 50% 15px 15px;
+    border: 5px solid #D9B58C;
+}
+
+.paulo-heading h1 {
+    font-size: 42px;
+    color: #F3D4AD;
+}
+
+.paulo-heading p {
+    font-size: 18px;
+}
+
+.paulo-label {
+    color: #E8BE91;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.paulo-about {
+    background-color: #FFFAF2;
+    padding: 35px;
+    margin: 30px 0;
+    border-left: 7px solid #A65D43;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #D6C2AE;
+}
+
+.paulo-about h2 {
+    color: #763F32;
+    font-size: 28px;
+}
+
+.paulo-about p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #55453B;
+}
+
+.paulo-books {
+    background-color: #E9D3BE;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.paulo-books h2 {
+    color: #763F32;
+    font-size: 28px;
+}
+
+.paulo-book-card {
+    background-color: #FFFAF2;
+    width: 250px;
+    padding: 20px;
+    margin: 25px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #C8AA91;
+}
+
+.paulo-book-cover {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.paulo-book-card h3 {
+    color: #763F32;
+}
+
+/* FREIDA MCFADDEN AUTHOR PAGE */
+
+.freida-page {
+    background-color: #E9EDF3;
+    font-family: Georgia, serif;
+    padding: 20px;
+}
+
+.freida-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #17283F;
+    color: white;
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 20px;
+}
+
+.freida-photo {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #AAB8C9;
+}
+
+.freida-heading h1 {
+    font-size: 40px;
+    color: #DCE5F0;
+}
+
+.freida-heading p {
+    font-size: 18px;
+}
+
+.freida-label {
+    color: #AAB8C9;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.freida-about {
+    background-color: white;
+    padding: 35px;
+    margin: 30px 0;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px #B7C1CE;
+}
+
+.freida-about h2 {
+    color: #17283F;
+    font-size: 28px;
+}
+
+.freida-about p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #414C5B;
+}
+
+.freida-books {
+    background-color: #D5DDE8;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.freida-books h2 {
+    color: #17283F;
+    font-size: 28px;
+}
+
+.freida-book-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.freida-book-card {
+    background-color: white;
+    width: 230px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #AAB5C4;
+}
+
+.freida-book-cover {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.freida-book-card h3 {
+    color: #17283F;
+}
+.colleen-page {
+    background-color: #F8EDF0;
+    font-family: Georgia, serif;
+    padding: 20px;
+}
+
+.colleen-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #713C50;
+    color: white;
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 20px;
+}
+
+.colleen-photo {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50% 50% 15px 15px;
+    border: 5px solid #E8BFCB;
+}
+
+.colleen-heading h1 {
+    font-size: 42px;
+    color: #F8DCE4;
+}
+
+.colleen-heading p {
+    font-size: 18px;
+}
+
+.colleen-label {
+    color: #E8BFCB;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.colleen-about {
+    background-color: white;
+    padding: 35px;
+    margin: 30px 0;
+    border-left: 7px solid #A65D78;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #D9C2CB;
+}
+
+.colleen-about h2 {
+    color: #713C50;
+    font-size: 28px;
+}
+
+.colleen-about p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #51434A;
+}
+
+.colleen-books {
+    background-color: #EED9E1;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.colleen-books h2 {
+    color: #713C50;
+    font-size: 28px;
+}
+
+.colleen-subtitle {
+    color: #805D6C;
+    font-size: 16px;
+}
+
+.colleen-book-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.colleen-book-card {
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #D1B5C0;
+}
+
+.colleen-book-cover {
+    width: 180px;
+    border-radius: 10px;
+}
+
+.colleen-book-card h3 {
+    color: #713C50;
+    font-size: 18px;
+}
+/* HOME PAGE */
+
+.home-page {
+    background-color: #F4E9E4;
+    font-family: Georgia, serif;
+    padding: 20px;
+}
+
+/* Welcome heading */
+.home-page h1 {
+    color: #49332D;
+    font-size: 48px;
+    margin-top: 60px;
+    margin-bottom: 70px;
+}
+
+/* Reading quote */
+.home-page h2 {
+    color: #805443;
+    font-size: 28px;
+    line-height: 1.5;
+    margin-top: 30px;
+}
+
+/* Quote author */
+.home-page p {
+    color: #9B765F;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Main image */
+.home-page .home-image {
+    width: 90%;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px #B8A49A;
+    margin-top: 15px;
+}
